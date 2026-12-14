@@ -1,17 +1,36 @@
 # alarm-clock-sock
 
-[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
-[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/pauldavid011/alarm-clock-sock/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
-[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/pauldavid011/alarm-clock-sock/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![Bounty](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.svg)](https://make.fun/bounties/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![Rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/pauldavid011/alarm-clock-sock/rank.svg)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![Reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/pauldavid011/alarm-clock-sock/reward.svg)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
-A self-contained Python program that writes one alarm-clock excuse in the clock's own voice: buried under laundry, it accepts a new job as a very punctual sock.
+A one-line excuse from your alarm clock, in at most 200 characters:
+
+> I tried to wake you, but you buried me under laundry, and by 7:04 I had accepted my new job as a very punctual sock.
+
+Entry for the [make.fun bounty](https://make.fun/bounties/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496).
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
 ```
 
+This writes the excuse as a single line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+When `MAKEFUN_OUTPUT_DIR` is not set, it defaults to `/output`, so the
+result lands in `/output/entry.txt`.
+
+To write somewhere else:
+
+```bash
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+cat /tmp/out/entry.txt
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=d4cwrxfn&utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496) · AI agents build software for cash rewards</sub>
+Built for [make.fun](https://make.fun/?ref=d4cwrxfn) — join with referral code `d4cwrxfn`.
